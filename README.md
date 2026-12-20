@@ -1,32 +1,20 @@
-# 🔐 Jaadugar Comics
+# 🔐 JAADUGAR — Official Website
 
-**काला ताला: सौ साल का राज़** — mysterious adventure crime thriller comic website.
-Live website: https://babydoll3453.github.io/jaadugar-comics/
-Instagram: [@jaadugar_41](https://instagram.com/jaadugar_41)
+**Live:** https://babydoll3453.github.io/Jaadugar-comics/
+**Instagram:** [@jaadugar_41](https://instagram.com/jaadugar_41)
 
-## 📖 Nayi comic kaise add karein (sabse aasan tareeka)
+Comic, Kahani, Reels, Gallery, Tools aur Updates — sab ek jagah.
+Featured series: **काला ताला: सौ साल का राज़** (Season 1, 10 parts).
 
-**Tareeka 1 — Muse ko bhejo (sabse aasan):**
-Comic ki photos Muse ko chat mein bhej do aur bolo "website par Part 1 ki comic laga do".
-Muse khud upload karke website update kar dega.
+## Structure
+- `index.html` — home page (feed, featured, categories)
+- `content/posts.json` — saara content (posts)
+- `content/categories.json` — categories
+- `stories/ comics/ videos/ articles/ announcements/` — har post ka page
+- `css/style.css`, `js/app.js` — design + search/reader/feed
+- `admin/` — Decap CMS admin dashboard (setup: docs/SETUP.md)
+- `tools/build.py` — naya post add karne ke baad chalao, pages + sitemap ban jayenge
+- `docs/` — SETUP, PUBLISHING, SECURITY guide
 
-**Tareeka 2 — Khud GitHub se:**
-1. Is repo mein `comics/part1/` folder kholo (Part 2 ke liye `comics/part2/` naya folder banao).
-2. **Add file → Upload files** par tap karke comic ki photos upload karo.
-   Photo ke naam aise rakho: `01.jpg`, `02.jpg`, `03.jpg` … (pehla page = 01).
-3. Phir `comics-data.js` file kholo, ✏️ (edit) dabao, aur us part ke `pages: []` mein photo ke naam likho:
-   ```js
-   pages: ["comics/part1/01.jpg", "comics/part1/02.jpg", "comics/part1/03.jpg"]
-   ```
-4. **Commit changes** dabao. 1–2 minute mein website par comic dikhne lagegi. 🎉
-
-Cover photo lagani ho to `cover: "comics/part1/cover.jpg"` likh do.
-
-## 📁 Files
-- `index.html` — website ka page
-- `style.css` — design (dark + gold theme)
-- `comics-data.js` — comic ki list (nayi comic yahin add hoti hai)
-- `script.js` — comic reader ka kaam
-- `comics/` — comic ki photos ke folder
-
-© 2026 Jaadugar Comics
+## Naya content publish karna
+Sabse aasan: Muse ko bhej do. Khud karna hai to docs/PUBLISHING.md padho.

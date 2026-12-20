@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search — JAADUGAR</title>
+<meta name="description" content="JAADUGAR website par search karo — kahani, comic, reel, tool.">
+<link rel="canonical" href="https://babydoll3453.github.io/Jaadugar-comics/search/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JAADUGAR">
+<meta property="og:title" content="Search">
+<meta property="og:description" content="JAADUGAR website par search karo — kahani, comic, reel, tool.">
+<meta property="og:url" content="https://babydoll3453.github.io/Jaadugar-comics/search/">
+<meta property="og:image" content="https://babydoll3453.github.io/Jaadugar-comics/assets/covers/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Content par jao</a>
+<div class="progress" id="progressBar"></div>
+<header class="header"><div class="header-in">
+<a class="logo" href="../">🔐 JAADUGAR<span>COMIC • KAHANI • REELS • TOOLS</span></a>
+<nav class="nav" aria-label="Main">
+<a href="../">Home</a><a href="../categories/?c=comic">Comic</a><a href="../categories/?c=kahani">Kahani</a><a href="../categories/?c=reels">Reels</a><a href="../categories/?c=tools">Tools</a><a href="../categories/">Categories</a><a href="../about/">About</a>
+</nav>
+<button class="icon-btn" data-search-open aria-label="Search karo">🔍</button>
+<button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+<a href="../">🏠 Home</a><a href="../categories/?c=comic">📚 Comic</a><a href="../categories/?c=kahani">✍️ Kahani</a><a href="../categories/?c=reels">🎬 Reels</a><a href="../categories/?c=gallery">🖼️ Gallery</a><a href="../categories/?c=tools">🛠️ Tools</a><a href="../categories/">🗂️ Categories</a><a href="../about/">👋 About</a>
+</nav></header>
+
+<main id="main"><div class="wrap">
+<section class="section">
+<div class="section-head"><h2>🔍 <span>Search</span></h2></div>
+<div class="search-box" style="margin:0 0 26px">
+<input id="searchPageInput" type="search" placeholder="Search karo — title, category, tag…" aria-label="Search">
+</div>
+<div class="grid" id="searchPageResults"></div>
+</section></div></main>
+
+<footer class="footer">
+<a class="logo" href="../">🔐 JAADUGAR</a>
+<nav><a href="../">Home</a><a href="../categories/?c=comic">Comic</a><a href="../categories/?c=kahani">Kahani</a><a href="../categories/?c=reels">Reels</a><a href="../categories/?c=tools">Tools</a><a href="../about/">About</a><a href="https://instagram.com/jaadugar_41" target="_blank" rel="noopener">📸 @jaadugar_41</a></nav>
+<p>© <span id="year">2026</span> Jaadugar • Comic, Kahani, Reels aur Tools — sab ek jagah.</p>
+</footer>
+<div class="search-overlay" id="searchOverlay" hidden role="dialog" aria-label="Search">
+<div class="search-box">
+<button class="icon-btn" id="searchClose" aria-label="Search band karo" style="float:right">✕</button>
+<input id="searchInput" type="search" placeholder="🔍 Search karo — kahani, comic, reel…" aria-label="Search">
+<div class="search-results" id="searchResults"></div>
+</div></div>
+<div class="reader" id="reader" hidden role="dialog" aria-label="Comic reader">
+<button class="icon-btn reader-close" id="closeReader" aria-label="Reader band karo">✕</button>
+<h3 id="readerTitle"></h3>
+<div class="stage" id="readerBody"></div>
+<div class="reader-nav">
+<button id="prevPage">◀ Peeche</button><span id="pageNo"></span><button id="nextPage">Aage ▶</button>
+<button id="zoomOut" aria-label="Zoom kam karo">➖</button><button id="zoomIn" aria-label="Zoom badhao">➕</button>
+<button id="fullscreenBtn">⛶ Full Screen</button>
+</div></div>
+<script src="../js/app.js"></script>
+</body>
+</html>

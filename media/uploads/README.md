@@ -1,0 +1,3 @@
+# Media Uploads
+Admin se upload ki gayi photos yahan aayengi.
+Comic pages ke liye naam aise rakho: part1-01.jpg, part1-02.jpg …

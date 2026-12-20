@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /Jaadugar-comics/admin/
+Sitemap: https://babydoll3453.github.io/Jaadugar-comics/sitemap.xml

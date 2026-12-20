@@ -1,0 +1,120 @@
+# JAADUGAR Admin — Decap CMS configuration
+# Login ke liye OAuth setup zaroori hai: docs/SETUP.md dekho.
+# Yahan koi password/token/secret NAHI hai — aur kabhi mat daalna.
+
+backend:
+  name: github
+  repo: babydoll3453/Jaadugar-comics
+  branch: main
+  # OAuth proxy deploy karne ke baad neeche wali do lines uncomment karke apna URL daalo:
+  # base_url: https://YOUR-OAUTH-PROXY.example.com
+  # auth_endpoint: auth
+
+media_folder: "media/uploads"
+public_folder: "/Jaadugar-comics/media/uploads"
+
+site_url: https://babydoll3453.github.io/Jaadugar-comics/
+display_url: https://babydoll3453.github.io/Jaadugar-comics/
+logo_url: https://babydoll3453.github.io/Jaadugar-comics/assets/favicon.svg
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "posts"
+    label: "📝 Posts (sab content)"
+    files:
+      - name: "all_posts"
+        label: "Saare Posts"
+        file: "content/posts.json"
+        fields:
+          - label: "Posts"
+            name: "posts"
+            widget: "list"
+            summary: "{{fields.emoji}} {{fields.title}} ({{fields.type}})"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Slug (URL, english chhote akshar, dash)", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Sirf chhote english akshar, number aur dash"] }
+              - label: "Type"
+                name: "type"
+                widget: "select"
+                options: ["article", "story", "comic", "gallery", "video", "announcement", "quote", "tool"]
+              - label: "Status"
+                name: "status"
+                widget: "select"
+                options: ["published", "draft", "archived"]
+                default: "draft"
+              - { label: "Featured (home page par upar)", name: "featured", widget: "boolean", default: false }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Description (card + Google ke liye)", name: "description", widget: "text" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["comic", "kahani", "reels", "gallery", "tools", "updates", "articles"]
+              - { label: "Tags", name: "tags", widget: "list", required: false }
+              - { label: "Author", name: "author", widget: "string", default: "Jaadugar" }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Reading time (jaise: 4 min)", name: "readingTime", widget: "string", required: false }
+              - { label: "Cover image", name: "cover", widget: "image", required: false }
+              - { label: "Cover alt text", name: "coverAlt", widget: "string", required: false }
+              - { label: "Emoji", name: "emoji", widget: "string", required: false }
+              - { label: "External URL (Instagram reel / YouTube link)", name: "externalUrl", widget: "string", required: false }
+              - { label: "Quote (badi line)", name: "quote", widget: "string", required: false }
+              - label: "Body (har paragraph alag item)"
+                name: "body"
+                widget: "list"
+                required: false
+                field: { label: "Paragraph", name: "paragraph", widget: "text" }
+              - label: "Gallery images"
+                name: "images"
+                widget: "list"
+                required: false
+                field: { label: "Image", name: "image", widget: "image" }
+              - label: "Comic episodes"
+                name: "episodes"
+                widget: "list"
+                required: false
+                summary: "Part {{fields.part}} — {{fields.title}}"
+                fields:
+                  - { label: "Part number", name: "part", widget: "number", value_type: "int" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Year", name: "year", widget: "string" }
+                  - { label: "Emoji", name: "emoji", widget: "string", required: false }
+                  - { label: "Description", name: "desc", widget: "text" }
+                  - label: "Pages (comic photo paths)"
+                    name: "pages"
+                    widget: "list"
+                    required: false
+                    field: { label: "Page image", name: "page", widget: "image" }
+
+  - name: "categories"
+    label: "🗂️ Categories"
+    files:
+      - name: "all_categories"
+        label: "Saari Categories"
+        file: "content/categories.json"
+        fields:
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            summary: "{{fields.emoji}} {{fields.name}}"
+            fields:
+              - { label: "Slug", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Sirf chhote english akshar, number aur dash"] }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Emoji", name: "emoji", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "Featured", name: "featured", widget: "boolean", default: false }
+
+  - name: "settings"
+    label: "⚙️ Website Settings"
+    files:
+      - name: "site_settings"
+        label: "Site Settings"
+        file: "content/settings.json"
+        fields:
+          - { label: "Site name", name: "siteName", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Instagram URL", name: "instagram", widget: "string" }
+          - { label: "Instagram handle", name: "instagramHandle", widget: "string" }
+          - { label: "Author", name: "author", widget: "string" }
+          - { label: "Base URL", name: "baseUrl", widget: "string" }
