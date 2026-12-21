@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline — JAADUGAR</title>
+<meta name="description" content="Internet band hai — Jaadugar ki duniya thodi der mein wapas aayegi.">
+<meta name="theme-color" content="#07030f">
+<link rel="icon" href="./assets/favicon.svg">
+<link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;
+    background:radial-gradient(60% 50% at 50% 38%,rgba(124,58,237,.35),transparent 70%),#07030f;
+    color:#f3eaff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+  .card{max-width:420px}
+  img{width:112px;height:112px;border-radius:26px}
+  h1{margin:18px 0 6px;font-size:28px;letter-spacing:.04em}
+  p{margin:8px 0;color:#cdbcf5;line-height:1.6}
+  .btn{display:inline-block;margin:14px 6px 0;padding:13px 26px;border:0;border-radius:999px;
+    background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff;font-size:16px;font-weight:700;
+    cursor:pointer;text-decoration:none}
+  .btn.ghost{background:transparent;border:1px solid #7c3aed;color:#e9d5ff}
+  small{display:block;margin-top:18px;color:#8f7cc4}
+</style>
+</head>
+<body>
+<main class="card">
+  <img src="./assets/icons/icon-192.png" alt="JAADUGAR wizard hat logo" width="112" height="112">
+  <h1>🪄 Internet band hai!</h1>
+  <p>Jaadugar ki topi abhi jaadu nahi kar pa rahi — net connection check karo.
+     Jo pages pehle khule the, woh offline bhi khul sakte hain.</p>
+  <p lang="hi">इंटरनेट बंद है — कनेक्शन चालू करके फिर कोशिश करो।</p>
+  <button class="btn" type="button" onclick="location.reload()">🔄 Phir try karo</button>
+  <a class="btn ghost" href="./">🏠 Home jao</a>
+  <small>JAADUGAR — Comic • Kahani • Reels • Tools</small>
+</main>
+<script>
+  /* Net wapas aate hi page khud refresh ho jayega. */
+  window.addEventListener("online", function () { location.reload(); });
+</script>
+</body>
+</html>

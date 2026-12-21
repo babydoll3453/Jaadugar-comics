@@ -11,6 +11,9 @@
      build.py also inlines this init in <head>; repeating it here keeps
      the toggle correct even on pages without the inline snippet. */
   var THEME_KEY = "jaadugar-theme";
+  /* Captured now: document.currentScript is null later in init().
+     Used as a fallback to locate the site root for the service worker. */
+  var SCRIPT_SRC = (document.currentScript && document.currentScript.src) || "";
   function storeGet(key, fallback) {
     try {
       var v = localStorage.getItem(key);
@@ -1455,9 +1458,39 @@
     });
   }
 
+  /* ---------- PWA: service worker ----------
+     Site root differs per host (Vercel "/" vs GitHub Pages
+     "/Jaadugar-comics/") and per page depth, so derive it — never
+     hard-code "/sw.js". Order: manifest link (present in every
+     page head, already depth-correct) → body[data-root] → this
+     script's own src ("<root>js/app.js"). */
+  function siteBaseUrl() {
+    var link = document.querySelector('link[rel="manifest"]');
+    if (link && link.href) {
+      return link.href.replace(/manifest\.webmanifest(?:[?#].*)?$/, "");
+    }
+    if (root) {
+      try { return new URL(root, location.href).href; } catch (e) { /* fall through */ }
+    }
+    if (SCRIPT_SRC) return SCRIPT_SRC.replace(/js\/app\.js(?:[?#].*)?$/, "");
+    return null;
+  }
+  function registerServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    /* Admin aur temp-email tool par SW register nahi karna. */
+    if (/\/(admin|tools\/temporary-email)(\/|$)/.test(location.pathname)) return;
+    var base = siteBaseUrl();
+    if (!base) return;
+    try {
+      navigator.serviceWorker.register(base + "sw.js", { scope: base })
+        .catch(function () { /* offline support optional hai */ });
+    } catch (e) { /* insecure context / file:// — chup chaap chhodo */ }
+  }
+
   /* ---------- boot ---------- */
   function init() {
     root = (document.body && document.body.getAttribute("data-root")) || "./";
+    registerServiceWorker();
     applyTheme(currentTheme); /* body ab maujood hai — uspar bhi lagao */
     recordHistory();
     initChrome();

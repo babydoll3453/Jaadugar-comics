@@ -29,3 +29,12 @@ Sabse aasan: Muse ko bhej do.
 Khud likhna hai to `/admin/` dashboard ke Editor mein likh kar JSON export
 karke Muse ko bhej do. Poori detail: docs/PUBLISHING.md
 Kya ban gaya hai aur kya baki hai: docs/README-ULTIMATE.md
+
+## PWA (phone par app jaisa install)
+Website installable PWA hai: `manifest.webmanifest` + `sw.js` (offline fallback
+`offline.html`, admin/temp-email cache nahi hota). Phone browser mein site khol
+kar "Add to Home Screen / Install app" se JAADUGAR icon ban jayega; content
+website se hi aata hai, naya content bina dobara install kiye dikhega.
+Icons `assets/icons/generate_icons.py` se bante hain aur GitHub Actions
+workflow `.github/workflows/generate-pwa-icons.yml` unhe repo mein commit karta hai.
+Privacy Policy alag site par hai, Admin panel bhi alag site par hai.
