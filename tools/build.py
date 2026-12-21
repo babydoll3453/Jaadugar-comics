@@ -39,12 +39,13 @@ HAT = ('<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="
        '<ellipse cx="50" cy="56" rx="42" ry="11" fill="url(#hg)"/><path d="M28 50 Q50 60 72 50 L74 58 Q50 68 26 58Z" fill="#3b0764"/>'
        '<circle cx="42" cy="34" r="2.6" fill="#fde68a"/><circle cx="58" cy="26" r="2" fill="#fff"/><path d="M66 38 l1.6 4 4 1.6-4 1.6L66 49l-1.6-3.8-4-1.6 4-1.6Z" fill="#fde68a"/></svg>')
 
+# Admin panel alag website (jaadugar-admin) par hai — public nav/footer mein admin link nahi.
 def header(root, title, desc, canonical, cover="assets/covers/og.svg", current="", slug=""):
     nav = "".join(f'<a href="{root}{u}"{" aria-current=\"page\"" if u == current else ""}>{n}</a>' for u, n in NAV)
     mnav = "".join(f'<a href="{root}{u}">{n}</a>' for u, n in NAV)
     mnav += (f'<a href="{root}categories/">Categories</a><a href="{root}search/">Search</a>'
              f'<a href="{root}saved/">Saved / Bookmarks</a><a href="{root}tools/temporary-email/">Temporary Email Tool</a>'
-             f'<a href="{root}admin/">Admin Dashboard</a>')
+)
     return f"""<!DOCTYPE html>
 <html lang="hi" data-theme="dark">
 <head>
@@ -92,7 +93,7 @@ def footer(root):
 <div><h3>Categories</h3><nav>{''.join(f'<a href="{root}categories/?c={c["slug"]}">{esc(c["emoji"])} {esc(c["name"])}</a>' for c in cats_list)}</nav></div>
 <div><h3>Jaadugar</h3><nav>
 <a href="{root}about/">About</a><a href="{root}saved/">Saved / Bookmarks</a><a href="{root}search/">Search</a>
-<a href="{root}tools/temporary-email/">Temporary Email Tool</a><a href="{root}admin/">Admin Dashboard</a>
+<a href="{root}tools/temporary-email/">Temporary Email Tool</a>
 <a href="https://babydoll3453.github.io/jaadugar-privacy/" target="_blank" rel="noopener">Privacy Policy</a><a href="{root}terms/">Terms</a><a href="{root}sitemap.xml">Sitemap</a></nav></div>
 </div><p class="copy">© <span id="year">2026</span> Jaadugar • Sab kahaniyan aur content original hai. Instagram: @jaadugar_41</p></footer>
 <nav class="bottom-nav" aria-label="Mobile bottom">
