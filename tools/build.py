@@ -64,7 +64,7 @@ def header(root, title, desc, canonical, cover="assets/covers/og.svg", current="
 <meta name="theme-color" content="#07030f">
 <link rel="icon" href="{root}assets/favicon.svg">
 <link rel="manifest" href="{root}manifest.webmanifest">
-<link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="{root}assets/favicon.svg">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">

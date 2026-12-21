@@ -18,7 +18,7 @@
  */
 "use strict";
 
-var CACHE_VERSION = "jaadugar-v1";
+var CACHE_VERSION = "jaadugar-v2";
 var CACHE_NAME = CACHE_VERSION;
 
 /* Core shell, relative to the scope (site root). */
@@ -30,10 +30,6 @@ var PRECACHE = [
   "css/style.css",
   "js/app.js",
   "assets/favicon.svg",
-  "assets/icons/icon-192.png",
-  "assets/icons/icon-512.png",
-  "assets/icons/maskable-512.png",
-  "assets/icons/apple-touch-icon.png"
 ];
 
 function scopeUrl(path) {
