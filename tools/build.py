@@ -93,7 +93,7 @@ def footer(root):
 <div><h3>Jaadugar</h3><nav>
 <a href="{root}about/">About</a><a href="{root}saved/">Saved / Bookmarks</a><a href="{root}search/">Search</a>
 <a href="{root}tools/temporary-email/">Temporary Email Tool</a><a href="{root}admin/">Admin Dashboard</a>
-<a href="{root}privacy/">Privacy Policy</a><a href="{root}terms/">Terms</a><a href="{root}sitemap.xml">Sitemap</a></nav></div>
+<a href="https://babydoll3453.github.io/jaadugar-privacy/" target="_blank" rel="noopener">Privacy Policy</a><a href="{root}terms/">Terms</a><a href="{root}sitemap.xml">Sitemap</a></nav></div>
 </div><p class="copy">© <span id="year">2026</span> Jaadugar • Sab kahaniyan aur content original hai. Instagram: @jaadugar_41</p></footer>
 <nav class="bottom-nav" aria-label="Mobile bottom">
 <a href="{root}"><b>🏠</b>Home</a><a href="{root}explore/"><b>🧭</b>Explore</a>
@@ -255,17 +255,16 @@ jahan sab kuch ulta hota hai!</p>
 <p><a class="btn gold" href="https://instagram.com/jaadugar_41" target="_blank" rel="noopener">📸 Instagram @jaadugar_41 par follow karo</a></p>
 <p>Baatchit ke liye Instagram DM sabse tez tarika hai.</p>""")
 
-simple_page("privacy", "Privacy Policy", "JAADUGAR website ki privacy policy — simple shabdon mein.",
-"""<p>Ye website ek static website hai. Yahan koi account banana nahi padta aur hum tumhara naam, email ya phone number nahi maangte.</p>
-<h2>Device par save hone wali cheezein</h2>
-<p>Bookmarks, reading history, theme pasand aur recent searches sirf tumhare apne phone/browser (localStorage) mein save hote hain.
-Ye hamare paas nahi aate. Browser ka data saaf karne se ye mit jate hain.</p>
-<h2>Temporary Email tool</h2>
-<p>Temporary Email tool free Guerrilla Mail service use karta hai. Woh email aur uspar aaya mail usi service ke paas rehta hai
-aur lagbhag 1 ghante mein delete ho jata hai. Important account (bank, Instagram, Gmail) ke liye use mat karo.</p>
-<h2>Bahari links</h2>
-<p>Instagram jaise bahari links par unki apni privacy policy lagti hai.</p>
-<p>Sawaal ho to Instagram <a class="read" href="https://instagram.com/jaadugar_41" target="_blank" rel="noopener">@jaadugar_41</a> par message karo.</p>""")
+# Privacy Policy alag website par hai (Jaadugar ki maang par) — purana /privacy/ URL wahan redirect karta hai
+write("privacy/index.html", f"""<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8">
+<meta http-equiv="refresh" content="0; url=https://babydoll3453.github.io/jaadugar-privacy/">
+<link rel="canonical" href="https://babydoll3453.github.io/jaadugar-privacy/">
+<title>Privacy Policy — JAADUGAR</title></head>
+<body style="font-family:system-ui;background:#07030f;color:#ede9fe;text-align:center;padding:60px 20px">
+<p>🪄 Privacy Policy alag website par hai.</p>
+<p><a style="color:#e879f9" href="https://babydoll3453.github.io/jaadugar-privacy/">Privacy Policy padho →</a></p>
+<script>location.replace("https://babydoll3453.github.io/jaadugar-privacy/")</script></body></html>""")
 
 simple_page("terms", "Terms & Conditions", "JAADUGAR website ke niyam — simple shabdon mein.",
 """<p>Is website ka sab content (kahaniyan, comic, art, tools) Jaadugar ka original kaam hai.</p>
@@ -383,7 +382,7 @@ write("404.html", page)
 today = datetime.date.today().isoformat()
 urls = [("", today)] + [(d + "/", today) for d, *_ in LISTINGS] + \
        [("categories/", today), ("about/", today), ("search/", today), ("saved/", today),
-        ("privacy/", today), ("terms/", today)] + [(url(p), p["date"]) for p in pub]
+        ("terms/", today)] + [(url(p), p["date"]) for p in pub]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u, d in urls:
     sm.append(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>")
