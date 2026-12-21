@@ -94,7 +94,7 @@ def footer(root):
 <div><h3>Jaadugar</h3><nav>
 <a href="{root}about/">About</a><a href="{root}saved/">Saved / Bookmarks</a><a href="{root}search/">Search</a>
 <a href="{root}tools/temporary-email/">Temporary Email Tool</a>
-<a href="https://babydoll3453.github.io/jaadugar-privacy/" target="_blank" rel="noopener">Privacy Policy</a><a href="{root}terms/">Terms</a><a href="{root}sitemap.xml">Sitemap</a></nav></div>
+<a href="https://babydoll3453.github.io/Jadugar-privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a><a href="{root}terms/">Terms</a><a href="{root}sitemap.xml">Sitemap</a></nav></div>
 </div><p class="copy">© <span id="year">2026</span> Jaadugar • Sab kahaniyan aur content original hai. Instagram: @jaadugar_41</p></footer>
 <nav class="bottom-nav" aria-label="Mobile bottom">
 <a href="{root}"><b>🏠</b>Home</a><a href="{root}explore/"><b>🧭</b>Explore</a>
@@ -259,13 +259,13 @@ jahan sab kuch ulta hota hai!</p>
 # Privacy Policy alag website par hai (Jaadugar ki maang par) — purana /privacy/ URL wahan redirect karta hai
 write("privacy/index.html", f"""<!DOCTYPE html>
 <html lang="hi"><head><meta charset="UTF-8">
-<meta http-equiv="refresh" content="0; url=https://babydoll3453.github.io/jaadugar-privacy/">
-<link rel="canonical" href="https://babydoll3453.github.io/jaadugar-privacy/">
+<meta http-equiv="refresh" content="0; url=https://babydoll3453.github.io/Jadugar-privacy-policy/">
+<link rel="canonical" href="https://babydoll3453.github.io/Jadugar-privacy-policy/">
 <title>Privacy Policy — JAADUGAR</title></head>
 <body style="font-family:system-ui;background:#07030f;color:#ede9fe;text-align:center;padding:60px 20px">
 <p>🪄 Privacy Policy alag website par hai.</p>
-<p><a style="color:#e879f9" href="https://babydoll3453.github.io/jaadugar-privacy/">Privacy Policy padho →</a></p>
-<script>location.replace("https://babydoll3453.github.io/jaadugar-privacy/")</script></body></html>""")
+<p><a style="color:#e879f9" href="https://babydoll3453.github.io/Jadugar-privacy-policy/">Privacy Policy padho →</a></p>
+<script>location.replace("https://babydoll3453.github.io/Jadugar-privacy-policy/")</script></body></html>""")
 
 simple_page("terms", "Terms & Conditions", "JAADUGAR website ke niyam — simple shabdon mein.",
 """<p>Is website ka sab content (kahaniyan, comic, art, tools) Jaadugar ka original kaam hai.</p>
