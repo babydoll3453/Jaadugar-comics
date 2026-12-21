@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081a12"/><stop offset="1" stop-color="#0d5c3f"/></linearGradient></defs><rect width="1200" height="675" fill="url(#g)"/><circle cx="600" cy="300" r="190" fill="none" stroke="#d4af37" stroke-opacity=".35" stroke-width="3"/><text x="600" y="360" font-size="170" text-anchor="middle">✍️</text><text x="600" y="560" font-family="Georgia,serif" font-size="64" letter-spacing="10" fill="#f3d27a" text-anchor="middle">KAHANI</text><text x="600" y="620" font-family="Arial" font-size="30" letter-spacing="6" fill="#ffffff" fill-opacity=".75" text-anchor="middle">JAADUGAR</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="KAHANI — JAADUGAR">
+  <title>KAHANI — JAADUGAR</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07030f"/>
+      <stop offset=".52" stop-color="#2a0f4a"/>
+      <stop offset="1" stop-color="#86198f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".55">
+      <stop offset="0" stop-color="#d946ef" stop-opacity=".5"/>
+      <stop offset=".6" stop-color="#d946ef" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#d8b4fe"/>
+      <stop offset=".8" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <circle cx="476" cy="445" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="900" cy="493" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="849" cy="164" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="705" cy="457" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="504" cy="152" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="105" cy="635" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="642" cy="501" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="294" cy="105" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="599" cy="453" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="653" cy="424" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="431" cy="275" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="166" cy="461" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="210" cy="513" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="449" cy="448" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="384" cy="330" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="73" cy="444" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="707" cy="47" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="646" cy="168" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="39" cy="394" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="298" cy="292" r="2.2" fill="#e9d5ff" opacity="0.35"/><circle cx="512" cy="67" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="474" cy="496" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="384" cy="63" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="146" cy="542" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="617" cy="139" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="211" cy="290" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="1069" cy="335" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="1067" cy="137" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="873" cy="285" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="1030" cy="133" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="104" cy="595" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="471" cy="547" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="1150" cy="612" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="1133" cy="298" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="1075" cy="614" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="947" cy="370" r="2.2" fill="#e9d5ff" opacity="0.35"/><circle cx="81" cy="350" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="484" cy="614" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="509" cy="543" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="635" cy="537" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="438" cy="449" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="569" cy="561" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="611" cy="644" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="845" cy="442" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="1004" cy="159" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="282" cy="450" r="1.6" fill="#e9d5ff" opacity="0.8"/>
+  <path transform="translate(180 150) scale(1.1)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#f9a8d4" opacity=".9"/><path transform="translate(1015 130) scale(0.85)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#fbbf24" opacity=".9"/><path transform="translate(950 470) scale(0.7)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#e9d5ff" opacity=".9"/><path transform="translate(235 490) scale(0.65)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#c084fc" opacity=".9"/>
+  <circle cx="600" cy="292" r="196" fill="none" stroke="#c084fc" stroke-opacity=".4" stroke-width="3"/>
+  <circle cx="600" cy="292" r="172" fill="none" stroke="#ec4899" stroke-opacity=".28" stroke-width="2" stroke-dasharray="4 10"/>
+  <text x="600" y="362" font-size="168" text-anchor="middle">✍️</text>
+  <text x="600" y="562" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="66" letter-spacing="10" fill="url(#word)" text-anchor="middle">KAHANI</text>
+  <text x="600" y="622" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="29" letter-spacing="7" fill="#cdbcf2" text-anchor="middle">JAADUGAR</text>
+</svg>

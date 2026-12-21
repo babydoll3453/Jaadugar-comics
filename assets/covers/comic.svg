@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12081f"/><stop offset="1" stop-color="#4a148c"/></linearGradient></defs><rect width="1200" height="675" fill="url(#g)"/><circle cx="600" cy="300" r="190" fill="none" stroke="#d4af37" stroke-opacity=".35" stroke-width="3"/><text x="600" y="360" font-size="170" text-anchor="middle">📚</text><text x="600" y="560" font-family="Georgia,serif" font-size="64" letter-spacing="10" fill="#f3d27a" text-anchor="middle">COMIC</text><text x="600" y="620" font-family="Arial" font-size="30" letter-spacing="6" fill="#ffffff" fill-opacity=".75" text-anchor="middle">JAADUGAR</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="COMIC — JAADUGAR">
+  <title>COMIC — JAADUGAR</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07030f"/>
+      <stop offset=".52" stop-color="#2e1065"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".55">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".5"/>
+      <stop offset=".6" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#d8b4fe"/>
+      <stop offset=".8" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <circle cx="376" cy="173" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="297" cy="225" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="441" cy="347" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="457" cy="357" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="564" cy="332" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="795" cy="184" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="447" cy="156" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="850" cy="174" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="913" cy="298" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="338" cy="609" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="490" cy="404" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="264" cy="484" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="898" cy="471" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="291" cy="145" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="614" cy="375" r="2.2" fill="#e9d5ff" opacity="0.35"/><circle cx="563" cy="208" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="317" cy="480" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="1025" cy="165" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="583" cy="127" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="1130" cy="486" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="349" cy="277" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="236" cy="584" r="2.2" fill="#e9d5ff" opacity="0.35"/><circle cx="852" cy="141" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="1082" cy="274" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="785" cy="611" r="2.2" fill="#e9d5ff" opacity="0.35"/><circle cx="773" cy="525" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="790" cy="501" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="398" cy="117" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="554" cy="157" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="197" cy="357" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="219" cy="263" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="968" cy="84" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="1116" cy="308" r="2.2" fill="#e9d5ff" opacity="0.8"/><circle cx="575" cy="81" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="473" cy="49" r="3" fill="#e9d5ff" opacity="0.35"/><circle cx="524" cy="371" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="351" cy="362" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="164" cy="40" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="44" cy="29" r="3" fill="#e9d5ff" opacity="0.55"/><circle cx="145" cy="380" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="393" cy="277" r="3" fill="#e9d5ff" opacity="0.8"/><circle cx="636" cy="51" r="1.6" fill="#e9d5ff" opacity="0.8"/><circle cx="861" cy="34" r="1.6" fill="#e9d5ff" opacity="0.55"/><circle cx="1148" cy="542" r="1.6" fill="#e9d5ff" opacity="0.35"/><circle cx="795" cy="47" r="2.2" fill="#e9d5ff" opacity="0.55"/><circle cx="760" cy="240" r="2.2" fill="#e9d5ff" opacity="0.35"/>
+  <path transform="translate(180 150) scale(1.1)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#f9a8d4" opacity=".9"/><path transform="translate(1015 130) scale(0.85)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#fbbf24" opacity=".9"/><path transform="translate(950 470) scale(0.7)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#e9d5ff" opacity=".9"/><path transform="translate(235 490) scale(0.65)" d="M0-11 L2.8-2.8 L11 0 L2.8 2.8 L0 11 L-2.8 2.8 L-11 0 L-2.8-2.8 Z" fill="#c084fc" opacity=".9"/>
+  <circle cx="600" cy="292" r="196" fill="none" stroke="#c084fc" stroke-opacity=".4" stroke-width="3"/>
+  <circle cx="600" cy="292" r="172" fill="none" stroke="#ec4899" stroke-opacity=".28" stroke-width="2" stroke-dasharray="4 10"/>
+  <text x="600" y="362" font-size="168" text-anchor="middle">📚</text>
+  <text x="600" y="562" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="66" letter-spacing="10" fill="url(#word)" text-anchor="middle">COMIC</text>
+  <text x="600" y="622" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="29" letter-spacing="7" fill="#cdbcf2" text-anchor="middle">JAADUGAR</text>
+</svg>

@@ -291,6 +291,94 @@
    ],
    "title": "Jaadugar Website Par Swagat Hai ✨",
    "type": "article"
+  },
+  {
+   "author": "Jaadugar",
+   "body": [
+    "JAADUGAR website ki cover art gallery — har category ke liye banayi gayi dark purple mystery art.",
+    "Kisi bhi photo par tap karo, badi hokar dikhegi. Nayi art aati rahegi."
+   ],
+   "category": "gallery",
+   "cover": "assets/covers/gallery.svg",
+   "coverAlt": "JAADUGAR cover art gallery",
+   "date": "2026-12-21",
+   "description": "JAADUGAR ki cover art — comic, kahani, reels aur tools ke poster ek jagah.",
+   "emoji": "🖼️",
+   "featured": false,
+   "images": [
+    "assets/covers/kaala-taala.svg",
+    "assets/covers/comic.svg",
+    "assets/covers/kahani.svg",
+    "assets/covers/reels.svg",
+    "assets/covers/articles.svg",
+    "assets/covers/gallery.svg",
+    "assets/covers/tools.svg",
+    "assets/covers/updates.svg"
+   ],
+   "readingTime": "Gallery",
+   "slug": "jaadugar-cover-art-gallery",
+   "status": "published",
+   "subtitle": "Dark purple mystery cover art, ek jagah.",
+   "tags": [
+    "gallery",
+    "cover-art",
+    "jaadugar"
+   ],
+   "title": "JAADUGAR Cover Art Gallery 🖼️",
+   "type": "gallery"
+  },
+  {
+   "author": "Jaadugar",
+   "body": [
+    "Kaala Taala universe ki sab cheezein ek jagah — kahani, comic series aur aage aane wale parts.",
+    "1897 se 2026 tak, ek taala, ek geet, sau saal ka raaz."
+   ],
+   "category": "comic",
+   "cover": "assets/covers/kaala-taala.svg",
+   "coverAlt": "Kaala Taala universe collection",
+   "date": "2026-12-21",
+   "description": "काला ताला: सौ साल का राज़ — kahani aur comic series ka poora collection.",
+   "emoji": "🔐",
+   "featured": true,
+   "items": [
+    "kaala-taala-part-1-bina-chhed-wala-taala",
+    "kaala-taala-comic-season-1"
+   ],
+   "readingTime": "Collection",
+   "slug": "kaala-taala-universe",
+   "status": "published",
+   "subtitle": "Ek taala, ek geet, sau saal ka raaz.",
+   "tags": [
+    "kaala-taala",
+    "collection",
+    "mystery"
+   ],
+   "title": "काला ताला Universe — Poora Collection 🔐",
+   "type": "collection"
+  },
+  {
+   "author": "Jaadugar",
+   "body": [
+    "Ramdeen ke aakhiri shabd, jo sau saal tak raaz bane rahe."
+   ],
+   "category": "kahani",
+   "cover": "assets/covers/kahani.svg",
+   "coverAlt": "Kaala Taala quote",
+   "date": "2026-12-20",
+   "description": "“गीत याद रखना, ताला गीत से खुलेगा!” — काला ताला Part 1 ki sabse mashhoor line.",
+   "emoji": "💬",
+   "featured": false,
+   "quote": "गीत याद रखना, ताला गीत से खुलेगा!",
+   "readingTime": "1 min",
+   "slug": "geet-yaad-rakhna-quote",
+   "status": "published",
+   "subtitle": "काला ताला ki pehchan wali line.",
+   "tags": [
+    "quote",
+    "kaala-taala"
+   ],
+   "title": "“गीत याद रखना, ताला गीत से खुलेगा!” 💬",
+   "type": "quote"
   }
  ]
 }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>JAADUGAR CMS Login — Decap CMS</title>
+<link rel="icon" href="../assets/favicon.svg">
+<!-- Decap ko batao ki config isi folder ki config.yml hai -->
+<link href="config.yml" type="text/yaml" rel="cms-config-url">
+<style>
+  body{margin:0;background:#07030f;color:#f4efff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+  .note{max-width:860px;margin:18px auto;padding:16px 20px;border:1px solid rgba(251,191,36,.55);
+    background:rgba(251,191,36,.10);border-radius:16px;line-height:1.65}
+  .note strong{color:#fbbf24}
+  .note a{color:#e879f9;font-weight:700}
+  .note .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .note .btn{display:inline-block;padding:9px 16px;border-radius:11px;text-decoration:none;color:#fff;
+    background:linear-gradient(90deg,#a855f7,#c026d3)}
+  .note .btn.ghost{background:#150a2e;color:#f4efff;border:1px solid rgba(168,85,247,.4)}
+</style>
+</head>
+<body>
+<!--
+  JAADUGAR CMS (Decap CMS) — asli CMS hai, koi fake login nahi hai.
+  Login GitHub se hota hai, lekin uske liye ek chhota OAuth setup chahiye
+  (GitHub Pages static hai). Poore steps: ../docs/SETUP.md
+  Tab tak: dashboard (index.html) se JSON export karke Muse ko bhej do.
+  Config: isi folder ki config.yml — usme koi secret nahi hai.
+-->
+<div class="note" role="note">
+  <strong>⚠️ Pehle sach jaan lo:</strong> ye asli Decap CMS hai, lekin
+  <strong>GitHub OAuth setup abhi pending hai</strong> — isliye “Login with GitHub”
+  abhi kaam nahi karega, error aa sakta hai. Setup ke steps
+  <a href="../docs/SETUP.md">docs/SETUP.md</a> mein hain (Sveltia token wala
+  aasan tareeka bhi wahi hai). Tab tak content publish karne ke liye
+  dashboard se JSON export karke Muse ko bhej do.
+  <div class="row">
+    <a class="btn" href="index.html">← Dashboard par wapas</a>
+    <a class="btn ghost" href="../docs/SETUP.md">Setup guide padho</a>
+    <a class="btn ghost" href="../docs/PUBLISHING.md">Publish kaise karein</a>
+    <a class="btn ghost" href="../" target="_blank" rel="noopener">🌐 Site dekho</a>
+  </div>
+</div>
+<script src="https://unpkg.com/decap-cms@^3/dist/decap-cms.js"></script>
+</body>
+</html>

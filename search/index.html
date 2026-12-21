@@ -1,66 +1,81 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="hi" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Search — JAADUGAR</title>
-<meta name="description" content="JAADUGAR website par search karo — kahani, comic, reel, tool.">
+<meta name="description" content="JAADUGAR website par kuch bhi dhundho — kahani, comic, reel, tool.">
 <link rel="canonical" href="https://babydoll3453.github.io/Jaadugar-comics/search/">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="JAADUGAR">
 <meta property="og:title" content="Search">
-<meta property="og:description" content="JAADUGAR website par search karo — kahani, comic, reel, tool.">
+<meta property="og:description" content="JAADUGAR website par kuch bhi dhundho — kahani, comic, reel, tool.">
 <meta property="og:url" content="https://babydoll3453.github.io/Jaadugar-comics/search/">
 <meta property="og:image" content="https://babydoll3453.github.io/Jaadugar-comics/assets/covers/og.svg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07030f">
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="stylesheet" href="../css/style.css">
+<script>try{var t=localStorage.getItem('jaadugar-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Content par jao</a>
 <div class="progress" id="progressBar"></div>
+<div class="loader" id="loader" aria-hidden="true"><div><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e879f9"/><stop offset=".55" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs><path d="M50 6 C44 24 30 40 20 52 C34 46 66 46 80 52 C70 40 58 22 62 8 C56 14 52 12 50 6Z" fill="url(#hg)"/><ellipse cx="50" cy="56" rx="42" ry="11" fill="url(#hg)"/><path d="M28 50 Q50 60 72 50 L74 58 Q50 68 26 58Z" fill="#3b0764"/><circle cx="42" cy="34" r="2.6" fill="#fde68a"/><circle cx="58" cy="26" r="2" fill="#fff"/><path d="M66 38 l1.6 4 4 1.6-4 1.6L66 49l-1.6-3.8-4-1.6 4-1.6Z" fill="#fde68a"/></svg><p>JAADUGAR</p><small>Preparing your world of Stories, Comics &amp; More…</small><div class="ring"></div></div></div>
 <header class="header"><div class="header-in">
-<a class="logo" href="../">🔐 JAADUGAR<span>COMIC • KAHANI • REELS • TOOLS</span></a>
-<nav class="nav" aria-label="Main">
-<a href="../">Home</a><a href="../categories/?c=comic">Comic</a><a href="../categories/?c=kahani">Kahani</a><a href="../categories/?c=reels">Reels</a><a href="../categories/?c=tools">Tools</a><a href="../categories/">Categories</a><a href="../about/">About</a>
-</nav>
+<a class="logo" href="../"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e879f9"/><stop offset=".55" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs><path d="M50 6 C44 24 30 40 20 52 C34 46 66 46 80 52 C70 40 58 22 62 8 C56 14 52 12 50 6Z" fill="url(#hg)"/><ellipse cx="50" cy="56" rx="42" ry="11" fill="url(#hg)"/><path d="M28 50 Q50 60 72 50 L74 58 Q50 68 26 58Z" fill="#3b0764"/><circle cx="42" cy="34" r="2.6" fill="#fde68a"/><circle cx="58" cy="26" r="2" fill="#fff"/><path d="M66 38 l1.6 4 4 1.6-4 1.6L66 49l-1.6-3.8-4-1.6 4-1.6Z" fill="#fde68a"/></svg><span style="display:block">JAADUGAR<span>COMIC • KAHANI • REELS • TOOLS</span></span></a>
+<nav class="nav" aria-label="Main"><a href="../" aria-current="page">Home</a><a href="../explore/">Explore</a><a href="../articles/">Articles</a><a href="../stories/">Stories</a><a href="../comics/">Comics</a><a href="../gallery/">Gallery</a><a href="../videos/">Videos</a><a href="../reels/">Reels</a><a href="../collections/">Collections</a><a href="../about/">About</a></nav>
 <button class="icon-btn" data-search-open aria-label="Search karo">🔍</button>
+<button class="icon-btn" data-theme-toggle aria-label="Dark / Light theme badlo">🌙</button>
 <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
 </div>
-<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
-<a href="../">🏠 Home</a><a href="../categories/?c=comic">📚 Comic</a><a href="../categories/?c=kahani">✍️ Kahani</a><a href="../categories/?c=reels">🎬 Reels</a><a href="../categories/?c=gallery">🖼️ Gallery</a><a href="../categories/?c=tools">🛠️ Tools</a><a href="../categories/">🗂️ Categories</a><a href="../about/">👋 About</a>
-</nav></header>
-
-<main id="main"><div class="wrap">
-<section class="section">
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile"><a href="../">Home</a><a href="../explore/">Explore</a><a href="../articles/">Articles</a><a href="../stories/">Stories</a><a href="../comics/">Comics</a><a href="../gallery/">Gallery</a><a href="../videos/">Videos</a><a href="../reels/">Reels</a><a href="../collections/">Collections</a><a href="../about/">About</a><a href="../categories/">Categories</a><a href="../search/">Search</a><a href="../saved/">Saved / Bookmarks</a><a href="../tools/temporary-email/">Temporary Email Tool</a><a href="../admin/">Admin Dashboard</a></nav></header>
+<main id="main"><div class="wrap"><section class="section">
 <div class="section-head"><h2>🔍 <span>Search</span></h2></div>
-<div class="search-box" style="margin:0 0 26px">
-<input id="searchPageInput" type="search" placeholder="Search karo — title, category, tag…" aria-label="Search">
-</div>
-<div class="grid" id="searchPageResults"></div>
+<input id="searchPageInput" class="search-page-input" type="search" placeholder="Search karo — jaise kaala taala, saanp, tool…" aria-label="Search">
+<p style="margin:16px 0"><label>Type: <select id="searchType" class="filter">
+<option value="">Sab types</option><option value="story">Kahani</option><option value="comic">Comic</option>
+<option value="video">Video/Reel</option><option value="article">Article</option><option value="gallery">Gallery</option>
+<option value="tool">Tool</option><option value="announcement">Announcement</option><option value="collection">Collection</option>
+</select></label></p>
+<div id="recentSearches"></div><div id="searchSuggest"></div>
+<div class="grid" id="searchPageResults" style="margin-top:20px"></div>
 </section></div></main>
-
-<footer class="footer">
-<a class="logo" href="../">🔐 JAADUGAR</a>
-<nav><a href="../">Home</a><a href="../categories/?c=comic">Comic</a><a href="../categories/?c=kahani">Kahani</a><a href="../categories/?c=reels">Reels</a><a href="../categories/?c=tools">Tools</a><a href="../about/">About</a><a href="https://instagram.com/jaadugar_41" target="_blank" rel="noopener">📸 @jaadugar_41</a></nav>
-<p>© <span id="year">2026</span> Jaadugar • Comic, Kahani, Reels aur Tools — sab ek jagah.</p>
-</footer>
-<div class="search-overlay" id="searchOverlay" hidden role="dialog" aria-label="Search">
+<footer class="footer"><div class="footer-in">
+<div><a class="logo" href="../"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e879f9"/><stop offset=".55" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs><path d="M50 6 C44 24 30 40 20 52 C34 46 66 46 80 52 C70 40 58 22 62 8 C56 14 52 12 50 6Z" fill="url(#hg)"/><ellipse cx="50" cy="56" rx="42" ry="11" fill="url(#hg)"/><path d="M28 50 Q50 60 72 50 L74 58 Q50 68 26 58Z" fill="#3b0764"/><circle cx="42" cy="34" r="2.6" fill="#fde68a"/><circle cx="58" cy="26" r="2" fill="#fff"/><path d="M66 38 l1.6 4 4 1.6-4 1.6L66 49l-1.6-3.8-4-1.6 4-1.6Z" fill="#fde68a"/></svg>JAADUGAR</a>
+<p>Har kahani mein ek raaz, har reel mein ek jaadu. Comic, kahani, reels, gallery aur tools — sab ek jagah.</p>
+<p><a href="https://instagram.com/jaadugar_41" target="_blank" rel="noopener">📸 Instagram @jaadugar_41</a></p></div>
+<div><h3>Explore</h3><nav>
+<a href="../explore/">Explore</a><a href="../stories/">Stories</a><a href="../comics/">Comics</a>
+<a href="../reels/">Reels</a><a href="../gallery/">Gallery</a><a href="../collections/">Collections</a></nav></div>
+<div><h3>Categories</h3><nav><a href="../categories/?c=comic">📚 Comic</a><a href="../categories/?c=kahani">✍️ Kahani</a><a href="../categories/?c=reels">🎬 Reels &amp; Video</a><a href="../categories/?c=gallery">🖼️ Gallery</a><a href="../categories/?c=tools">🛠️ Tools</a><a href="../categories/?c=updates">📢 Updates</a><a href="../categories/?c=articles">📰 Articles</a></nav></div>
+<div><h3>Jaadugar</h3><nav>
+<a href="../about/">About</a><a href="../saved/">Saved / Bookmarks</a><a href="../search/">Search</a>
+<a href="../tools/temporary-email/">Temporary Email Tool</a><a href="../admin/">Admin Dashboard</a>
+<a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../sitemap.xml">Sitemap</a></nav></div>
+</div><p class="copy">© <span id="year">2026</span> Jaadugar • Sab kahaniyan aur content original hai. Instagram: @jaadugar_41</p></footer>
+<nav class="bottom-nav" aria-label="Mobile bottom">
+<a href="../"><b>🏠</b>Home</a><a href="../explore/"><b>🧭</b>Explore</a>
+<a href="../comics/"><b>📚</b>Comics</a><a href="../reels/"><b>🎬</b>Reels</a>
+<a href="../saved/"><b>🔖</b>Saved</a></nav>
+<div class="search-overlay" id="searchOverlay" hidden role="dialog" aria-modal="true" aria-label="Search">
 <div class="search-box">
 <button class="icon-btn" id="searchClose" aria-label="Search band karo" style="float:right">✕</button>
 <input id="searchInput" type="search" placeholder="🔍 Search karo — kahani, comic, reel…" aria-label="Search">
+<div id="searchSuggest"></div>
 <div class="search-results" id="searchResults"></div>
 </div></div>
-<div class="reader" id="reader" hidden role="dialog" aria-label="Comic reader">
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-label="Reader">
 <button class="icon-btn reader-close" id="closeReader" aria-label="Reader band karo">✕</button>
 <h3 id="readerTitle"></h3>
 <div class="stage" id="readerBody"></div>
 <div class="reader-nav">
-<button id="prevPage">◀ Peeche</button><span id="pageNo"></span><button id="nextPage">Aage ▶</button>
+<button id="prevEp">⏮ Pichhla Part</button><button id="prevPage">◀ Peeche</button><span id="pageNo"></span><button id="nextPage">Aage ▶</button><button id="nextEp">Agla Part ⏭</button>
 <button id="zoomOut" aria-label="Zoom kam karo">➖</button><button id="zoomIn" aria-label="Zoom badhao">➕</button>
 <button id="fullscreenBtn">⛶ Full Screen</button>
 </div></div>
-<script src="../js/app.js"></script>
+<div class="toast" id="toast" role="status"></div>
+<script src="../js/app.js" defer></script>
 </body>
 </html>

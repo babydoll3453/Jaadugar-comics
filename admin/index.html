@@ -3,18 +3,215 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex">
-<title>JAADUGAR Admin — Content Dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<title>JAADUGAR Admin — Dashboard</title>
+<meta name="description" content="JAADUGAR website ka content dashboard — posts, editor, media, categories aur settings.">
 <link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="admin.css">
 </head>
 <body>
-<!--
-  JAADUGAR Admin (Decap CMS)
-  Ye asli CMS hai — koi fake login nahi hai.
-  Login GitHub se hota hai, lekin uske liye ek chhota OAuth setup chahiye.
-  Poore steps: docs/SETUP.md padho.
-  Tab tak naya content Muse ko bhej do, woh publish kar dega (docs/PUBLISHING.md).
--->
-<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+<a class="skip" href="#main">Content par jao</a>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Admin menu">
+    <div class="brand">JAADUGAR<small>ADMIN DASHBOARD</small></div>
+    <nav>
+      <button class="nav-btn active" data-view="dashboard">📊 Dashboard</button>
+      <button class="nav-btn" data-view="content">📝 Content</button>
+      <button class="nav-btn" data-view="editor">✏️ Editor</button>
+      <button class="nav-btn" data-view="media">🖼️ Media</button>
+      <button class="nav-btn" data-view="categories">🗂️ Categories</button>
+      <button class="nav-btn" data-view="settings">⚙️ Settings</button>
+      <a class="nav-btn" href="cms.html">🔐 CMS Login</a>
+      <a class="nav-btn" href="../" target="_blank" rel="noopener">🌐 Site dekho ↗</a>
+    </nav>
+    <div class="side-foot">Ye dashboard sirf asli data dikhata hai — <code>content/posts.json</code> se. Koi fake login, fake views ya fake stats nahi hain.</div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="topbar">
+      <button class="btn ghost small burger" id="burger" aria-label="Menu kholo">☰ Menu</button>
+      <h1 id="pageTitle">📊 Dashboard</h1>
+      <div class="spacer"></div>
+      <button class="btn ghost small" id="themeBtn" type="button">☀️ Light theme</button>
+      <a class="btn ghost small" href="../" target="_blank" rel="noopener">🌐 Site dekho</a>
+    </div>
+
+    <div class="banner" role="note">
+      <strong>⚠️ Sach baat pehle:</strong> is browser dashboard se <strong>direct publish nahi hota</strong> —
+      website static hai (GitHub Pages + Vercel), yahan koi server/login nahi hai.
+      Publish karne ke 2 tareeke hain:
+      <strong>(1)</strong> <a href="cms.html">CMS Login</a> — lekin uske liye pehle GitHub OAuth setup karna hoga
+      (<a href="../docs/SETUP.md">docs/SETUP.md</a>), ya
+      <strong>(2)</strong> Editor se JSON export karke <strong>Muse ko bhej do</strong> — Muse publish kar dega.
+      Editor mein likha draft sirf <em>isi browser</em> mein save hota hai (localStorage).
+    </div>
+    <p class="muted" id="loadStatus">Data load ho raha hai…</p>
+
+    <section class="view active" id="view-dashboard">
+      <div class="grid stats" id="statCards"></div>
+      <div class="grid two">
+        <div class="card"><h2>📌 Type ke hisaab se</h2><div id="byType"></div></div>
+        <div class="card"><h2>🗂️ Category ke hisaab se</h2><div id="byCategory"></div></div>
+      </div>
+      <div class="card">
+        <h2>🕒 Recent posts</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Post</th><th>Type</th><th>Category</th><th>Date</th><th>Status</th><th></th></tr></thead>
+          <tbody id="recentBody"></tbody>
+        </table></div>
+        <div class="actions">
+          <button class="btn" data-goto="editor" type="button">✏️ Naya post likho</button>
+          <button class="btn ghost" data-goto="content" type="button">📝 Saara content dekho</button>
+          <a class="btn ghost" href="cms.html">🔐 CMS Login (setup pending)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-content">
+      <div class="toolbar">
+        <div class="grow"><input type="search" id="searchBox" placeholder="🔍 Title, slug, tag ya category search karo…" aria-label="Search"></div>
+        <div><select id="typeFilter" aria-label="Type filter"><option value="">Sab types</option></select></div>
+        <div><select id="statusFilter" aria-label="Status filter">
+          <option value="">Sab status</option><option value="published">Published</option>
+          <option value="draft">Draft</option><option value="archived">Archived</option>
+        </select></div>
+        <div><select id="sortSel" aria-label="Sort">
+          <option value="date-desc">Date: naye pehle</option>
+          <option value="date-asc">Date: purane pehle</option>
+          <option value="title-asc">Title: A–Z</option>
+          <option value="title-desc">Title: Z–A</option>
+          <option value="type-asc">Type: A–Z</option>
+        </select></div>
+      </div>
+      <p class="muted" id="contentCount"></p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Post</th><th>Type</th><th>Category</th><th>Date</th><th>Status</th><th>Featured</th><th>Actions</th></tr></thead>
+        <tbody id="contentBody"></tbody>
+      </table></div>
+      <p class="muted">“Duplicate” dabane se post ki copy Editor mein khul jayegi (naya slug <code>-copy</code> ke saath) — wahan badal kar JSON export karo.</p>
+    </section>
+
+    <section class="view" id="view-editor">
+      <div class="editor-layout">
+        <form class="card" id="editorForm" novalidate>
+          <h2>✏️ Post Editor</h2>
+          <p class="muted" id="autosaveNote">Draft apne aap isi browser mein save hota rahega.</p>
+          <div class="errors" id="editorErrors"><strong>Ye theek karo:</strong><ul id="editorErrorList"></ul></div>
+          <div class="field"><label for="f-title">Title *</label>
+            <input id="f-title" required placeholder="Jaise: काला ताला — Part 2"></div>
+          <div class="form-grid">
+            <div class="field"><label for="f-slug">Slug (URL) *</label>
+              <input id="f-slug" required placeholder="kaala-taala-part-2">
+              <div class="hint">Title se apne aap banta hai. Sirf chhote english akshar, number, dash.</div></div>
+            <div class="field"><label for="f-emoji">Emoji</label>
+              <input id="f-emoji" placeholder="🔐" maxlength="8"></div>
+          </div>
+          <div class="field"><label for="f-subtitle">Subtitle</label>
+            <input id="f-subtitle" placeholder="Ek line mein hook"></div>
+          <div class="field"><label for="f-description">Description *</label>
+            <textarea id="f-description" style="min-height:80px" placeholder="Card aur Google par dikhne wali 1–2 line"></textarea></div>
+          <div class="form-grid">
+            <div class="field"><label for="f-type">Type *</label>
+              <select id="f-type">
+                <option value="story">story — Kahani</option>
+                <option value="comic">comic — Comic</option>
+                <option value="video">video — Video/Reel</option>
+                <option value="reel">reel — Reel</option>
+                <option value="article">article — Article</option>
+                <option value="announcement">announcement — Ghoshna</option>
+                <option value="gallery">gallery — Gallery</option>
+                <option value="quote">quote — Quote</option>
+                <option value="tool">tool — Tool</option>
+                <option value="collection">collection — Collection</option>
+              </select></div>
+            <div class="field"><label for="f-category">Category *</label>
+              <select id="f-category"></select></div>
+            <div class="field"><label for="f-status">Status</label>
+              <select id="f-status">
+                <option value="draft">draft (abhi nahi dikhega)</option>
+                <option value="published">published (live)</option>
+                <option value="archived">archived (record only)</option>
+              </select></div>
+            <div class="field"><label for="f-date">Date *</label>
+              <input id="f-date" type="date"></div>
+            <div class="field"><label for="f-author">Author</label>
+              <input id="f-author" value="Jaadugar"></div>
+            <div class="field"><label for="f-readingTime">Reading time</label>
+              <input id="f-readingTime" placeholder="4 min"></div>
+          </div>
+          <div class="field"><label for="f-tags">Tags (comma se alag karo)</label>
+            <input id="f-tags" placeholder="kaala-taala, mystery, season-1"></div>
+          <div class="field"><label for="f-cover">Cover image path</label>
+            <input id="f-cover" list="coverList" placeholder="assets/covers/kaala-taala.svg">
+            <datalist id="coverList"></datalist>
+            <div class="hint">Media tab se copy karke yahan paste kar sakte ho.</div></div>
+          <div class="field"><label for="f-externalUrl">External URL (Instagram reel / YouTube link)</label>
+            <input id="f-externalUrl" type="url" placeholder="https://instagram.com/reel/…"></div>
+          <div class="field"><label for="f-quote">Quote (badi line)</label>
+            <input id="f-quote" placeholder="गीत याद रखना, ताला गीत से खुलेगा!"></div>
+          <div class="field"><label for="f-body">Body (har paragraph ke beech ek khaali line)</label>
+            <textarea id="f-body" style="min-height:220px" placeholder="Pehla paragraph…&#10;&#10;Doosra paragraph…"></textarea></div>
+          <div class="field check"><input type="checkbox" id="f-featured">
+            <label for="f-featured" style="margin:0">⭐ Featured (home page par upar)</label></div>
+          <div class="actions">
+            <button class="btn" type="button" id="exportPostBtn">⬇️ Post JSON download</button>
+            <button class="btn ghost" type="button" id="copyPostBtn">📋 Post JSON copy</button>
+            <button class="btn ghost" type="button" id="exportAllBtn">⬇️ Poora posts.json download</button>
+            <button class="btn ghost" type="button" id="clearDraftBtn">🗑️ Draft saaf karo</button>
+          </div>
+          <p class="muted">“Poora posts.json” mein ye post jud jayega (slug pehle se hai to wohi post update ho jayega).
+          Download ki hui file Muse ko bhej do ya repo mein <code>content/posts.json</code> se badal do — tabhi live hoga.</p>
+        </form>
+        <div class="sticky">
+          <h2>👀 Live preview</h2>
+          <div class="card preview-card">
+            <img id="pv-cover" alt="Cover preview">
+            <div class="preview-body">
+              <span class="pill" id="pv-type">story</span>
+              <span class="pill" id="pv-status">draft</span>
+              <h3><span id="pv-emoji"></span> <span id="pv-title">Title yahan dikhega</span></h3>
+              <p class="muted" id="pv-subtitle"></p>
+              <p id="pv-description"></p>
+              <p class="muted" id="pv-meta"></p>
+              <p id="pv-quote" style="font-style:italic"></p>
+              <p class="muted" id="pv-url"></p>
+            </div>
+          </div>
+          <p class="muted">Preview sirf card jaisa hai — asli page publish ke baad banta hai.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-media">
+      <p class="muted">Website mein pehle se maujood cover images. “URL copy” karke Editor ke cover field mein paste karo.
+      Nayi photo upload yahan se nahi hoti — uske liye CMS login (OAuth setup) ya Muse ko photo bhejna hoga.</p>
+      <div class="grid media-grid" id="mediaGrid"></div>
+    </section>
+
+    <section class="view" id="view-categories">
+      <p class="muted">Categories <code>content/categories.json</code> se aayi hain, counts asli posts se gine gaye hain.
+      Yahan badlav karke JSON export karo — live karne ke liye file Muse ko bhejo ya repo mein badlo.</p>
+      <div id="catList"></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="addCatBtn">➕ Nayi category</button>
+        <button class="btn" type="button" id="exportCatBtn">⬇️ categories.json download</button>
+        <button class="btn ghost" type="button" id="copyCatBtn">📋 categories.json copy</button>
+      </div>
+    </section>
+
+    <section class="view" id="view-settings">
+      <p class="muted">Settings <code>content/settings.json</code> se aayi hain. Badlav karke JSON export karo —
+      live karne ke liye file Muse ko bhejo ya repo mein badlo. Yahan koi password/token nahi hota, aur kabhi daalna bhi mat.</p>
+      <div class="card"><div id="settingsForm"></div>
+        <div class="actions">
+          <button class="btn" type="button" id="exportSetBtn">⬇️ settings.json download</button>
+          <button class="btn ghost" type="button" id="copySetBtn">📋 settings.json copy</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="admin.js"></script>
 </body>
 </html>

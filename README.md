@@ -1,20 +1,31 @@
 # 🔐 JAADUGAR — Official Website
 
 **Live:** https://babydoll3453.github.io/Jaadugar-comics/
+(Vercel par bhi wahi site chalti hai.)
 **Instagram:** [@jaadugar_41](https://instagram.com/jaadugar_41)
 
 Comic, Kahani, Reels, Gallery, Tools aur Updates — sab ek jagah.
 Featured series: **काला ताला: सौ साल का राज़** (Season 1, 10 parts).
+Free **Temporary Email** tool bhi hai: `tools/temporary-email/`
 
 ## Structure
 - `index.html` — home page (feed, featured, categories)
 - `content/posts.json` — saara content (posts)
 - `content/categories.json` — categories
-- `stories/ comics/ videos/ articles/ announcements/` — har post ka page
+- `content/settings.json` — site name, tagline, Instagram link
+- `stories/ comics/ videos/ articles/ announcements/ gallery/ posts/ tools/ collections/`
+  — har post ka page
 - `css/style.css`, `js/app.js` — design + search/reader/feed
-- `admin/` — Decap CMS admin dashboard (setup: docs/SETUP.md)
+- `admin/index.html` — admin dashboard (asli counts, content list, editor,
+  media, categories, settings, JSON export; login nahi chahiye,
+  direct publish nahi hota)
+- `admin/cms.html` + `admin/config.yml` — Decap CMS login page
+  (GitHub OAuth setup pending — docs/SETUP.md dekho)
 - `tools/build.py` — naya post add karne ke baad chalao, pages + sitemap ban jayenge
-- `docs/` — SETUP, PUBLISHING, SECURITY guide
+- `docs/` — README-ULTIMATE (feature status), SETUP, PUBLISHING, SECURITY guide
 
 ## Naya content publish karna
-Sabse aasan: Muse ko bhej do. Khud karna hai to docs/PUBLISHING.md padho.
+Sabse aasan: Muse ko bhej do.
+Khud likhna hai to `/admin/` dashboard ke Editor mein likh kar JSON export
+karke Muse ko bhej do. Poori detail: docs/PUBLISHING.md
+Kya ban gaya hai aur kya baki hai: docs/README-ULTIMATE.md
