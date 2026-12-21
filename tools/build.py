@@ -272,6 +272,18 @@ write("privacy/index.html", f"""<!DOCTYPE html>
 <p><a style="color:#e879f9" href="https://babydoll3453.github.io/Jadugar-privacy-policy/">Privacy Policy padho →</a></p>
 <script>location.replace("https://babydoll3453.github.io/Jadugar-privacy-policy/")</script></body></html>""")
 
+# Admin Panel alag website par hai (Jaadugar ki maang par) — purana /admin/ URL wahan redirect karta hai
+write("admin/index.html", f"""<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=https://babydoll3453.github.io/Jadugar-admit-panel/">
+<link rel="canonical" href="https://babydoll3453.github.io/Jadugar-admit-panel/">
+<title>Admin Panel — JAADUGAR</title></head>
+<body style="font-family:system-ui;background:#07030f;color:#ede9fe;text-align:center;padding:60px 20px">
+<p>🪄 Admin Panel alag website par hai.</p>
+<p><a style="color:#e879f9" href="https://babydoll3453.github.io/Jadugar-admit-panel/">Admin Panel kholo →</a></p>
+<script>location.replace("https://babydoll3453.github.io/Jadugar-admit-panel/")</script></body></html>""")
+
 simple_page("terms", "Terms & Conditions", "JAADUGAR website ke niyam — simple shabdon mein.",
 """<p>Is website ka sab content (kahaniyan, comic, art, tools) Jaadugar ka original kaam hai.</p>
 <h2>Use karne ke niyam</h2>
