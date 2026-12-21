@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temporary Email — Free Mein Banao — JAADUGAR</title>
+<meta name="description" content="Free temporary email banao — bina signup ke email milega, OTP aur mail yahin page par dikhega.">
+<link rel="canonical" href="https://babydoll3453.github.io/Jaadugar-comics/tools/temporary-email/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JAADUGAR">
+<meta property="og:title" content="Temporary Email — Free Mein Banao">
+<meta property="og:description" content="Bina signup, bina paisa — ek click mein temporary email.">
+<meta property="og:url" content="https://babydoll3453.github.io/Jaadugar-comics/tools/temporary-email/">
+<meta property="og:image" content="https://babydoll3453.github.io/Jaadugar-comics/assets/covers/tools.svg">
+<link rel="icon" href="../../assets/favicon.svg">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../css/style.css">
+<style>
+.tool-box{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow);margin:26px 0}
+.email-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.email-addr{flex:1;min-width:220px;font-size:clamp(16px,4vw,22px);font-weight:800;background:var(--bg2);border:1px dashed var(--gold);border-radius:14px;padding:14px 16px;word-break:break-all;text-align:center}
+.tbtn{background:linear-gradient(180deg,#ffa63d,var(--gold));color:#fff;border:0;border-radius:999px;padding:13px 22px;font-weight:800;cursor:pointer;font-family:var(--sans);font-size:15px}
+.tbtn.alt{background:var(--surface);color:var(--text);border:1px solid var(--line)}
+.tbtn:hover{transform:translateY(-1px)}
+.warn{background:#fff3df;border:1px solid rgba(245,140,20,.5);border-radius:16px;padding:16px 18px;margin:18px 0}
+.msg{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:12px 0;background:var(--surface2);cursor:pointer;text-align:left;width:100%;font-family:var(--sans);color:var(--text)}
+.msg:hover{border-color:var(--gold)} .msg b{font-size:16px} .msg small{color:var(--muted);display:block}
+.msg-body{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0;font-size:15px;overflow:auto}
+.status{color:var(--muted);text-align:center;padding:14px}
+</style>
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Content par jao</a>
+<div class="progress" id="progressBar"></div>
+<header class="header"><div class="header-in">
+<a class="logo" href="../../">🔐 JAADUGAR<span>COMIC • KAHANI • REELS • TOOLS</span></a>
+<nav class="nav" aria-label="Main">
+<a href="../../">Home</a><a href="../../categories/?c=comic">Comic</a><a href="../../categories/?c=kahani">Kahani</a><a href="../../categories/?c=reels">Reels</a><a href="../../categories/?c=tools">Tools</a><a href="../../categories/">Categories</a><a href="../../about/">About</a>
+</nav>
+<button class="icon-btn" data-search-open aria-label="Search karo">🔍</button>
+<button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+<a href="../../">🏠 Home</a><a href="../../categories/?c=comic">📚 Comic</a><a href="../../categories/?c=kahani">✍️ Kahani</a><a href="../../categories/?c=reels">🎬 Reels</a><a href="../../categories/?c=gallery">🖼️ Gallery</a><a href="../../categories/?c=tools">🛠️ Tools</a><a href="../../categories/">🗂️ Categories</a><a href="../../about/">👋 About</a>
+</nav></header>
+
+<main id="main"><article class="article" style="max-width:820px">
+<a class="chip" href="../../categories/?c=tools">🛠️ Tools</a>
+<h1>📧 Temporary Email</h1>
+<p class="subtitle">Bina signup, bina paisa — tumhara temporary email taiyaar hai. Ise copy karke jahan chahiye wahan dal do, mail/OTP yahin dikhega.</p>
+
+<div class="tool-box">
+<div class="email-row">
+<div class="email-addr" id="emailAddr">Email ban raha hai… ⏳</div>
+</div>
+<div class="email-row" style="justify-content:center;margin-top:16px">
+<button class="tbtn" id="copyBtn">📋 Copy Karo</button>
+<button class="tbtn alt" id="refreshBtn">🔄 Inbox Refresh</button>
+<button class="tbtn alt" id="newBtn">✨ Naya Email Banao</button>
+</div>
+<p class="status" id="status">Inbox check ho raha hai…</p>
+<div id="inbox"></div>
+<div id="readerBox"></div>
+</div>
+
+<div class="warn">⚠️ <b>Dhyan do:</b> Ye email temporary hai — mail lagbhag <b>1 ghante</b> mein delete ho jata hai. Bank, Instagram, Gmail jaise important account ke liye ye email <b>mat</b> use karo. Sirf faltu website par signup, free trial aur spam se bachne ke liye theek hai. Page band karne se pehle OTP/mail copy kar lena.</div>
+
+<h2>Kaise use karein?</h2>
+<p>1. Upar wala email copy karo.<br>2. Jis website par signup karna hai, wahan ye email dal do.<br>3. Wapas is page par aao aur <b>Inbox Refresh</b> dabao — mail yahin dikhega. Naya mail apne aap bhi check hota rehta hai.</p>
+<p style="color:var(--muted);font-size:14px">Ye free service Guerrilla Mail ke dwara chalti hai, isliye email unke domain par banta hai.</p>
+</article></main>
+
+<footer class="footer">
+<a class="logo" href="../../">🔐 JAADUGAR</a>
+<nav><a href="../../">Home</a><a href="../../categories/?c=comic">Comic</a><a href="../../categories/?c=kahani">Kahani</a><a href="../../categories/?c=reels">Reels</a><a href="../../categories/?c=tools">Tools</a><a href="../../about/">About</a><a href="https://instagram.com/jaadugar_41" target="_blank" rel="noopener">📸 @jaadugar_41</a></nav>
+<p>© <span id="year">2026</span> Jaadugar • Comic, Kahani, Reels aur Tools — sab ek jagah.</p>
+</footer>
+<div class="search-overlay" id="searchOverlay" hidden role="dialog" aria-label="Search">
+<div class="search-box">
+<button class="icon-btn" id="searchClose" aria-label="Search band karo" style="float:right">✕</button>
+<input id="searchInput" type="search" placeholder="🔍 Search karo — kahani, comic, reel…" aria-label="Search">
+<div class="search-results" id="searchResults"></div>
+</div></div>
+<div class="reader" id="reader" hidden role="dialog" aria-label="Comic reader">
+<button class="icon-btn reader-close" id="closeReader" aria-label="Reader band karo">✕</button>
+<h3 id="readerTitle"></h3>
+<div class="stage" id="readerBody"></div>
+<div class="reader-nav">
+<button id="prevPage">◀ Peeche</button><span id="pageNo"></span><button id="nextPage">Aage ▶</button>
+<button id="zoomOut" aria-label="Zoom kam karo">➖</button><button id="zoomIn" aria-label="Zoom badhao">➕</button>
+<button id="fullscreenBtn">⛶ Full Screen</button>
+</div></div>
+<script src="../../js/app.js"></script>
+<script>
+(function(){
+var API="https://api.guerrillamail.com/ajax.php";
+var sid=localStorage.getItem("jaadugar_temp_sid")||"";
+var email=localStorage.getItem("jaadugar_temp_email")||"";
+var msgs=[];
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function call(params){
+  var q=Object.keys(params).map(function(k){return k+"="+encodeURIComponent(params[k])}).join("&");
+  return fetch(API+"?"+q).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()});
+}
+function save(){localStorage.setItem("jaadugar_temp_sid",sid);localStorage.setItem("jaadugar_temp_email",email)}
+function showEmail(){$("emailAddr").textContent=email||"Email ban raha hai… ⏳"}
+function render(){
+  var box=$("inbox");
+  if(!msgs.length){box.innerHTML='<p class="status">📭 Abhi koi mail nahi aaya. Mail bhejne ke baad Refresh dabao.</p>';return}
+  box.innerHTML=msgs.map(function(m,i){
+    return '<button class="msg" data-i="'+i+'"><small>'+esc(m.mail_from)+' • '+esc(m.mail_date)+'</small><b>'+esc(m.mail_subject||"(bina subject)")+'</b><small>'+esc((m.mail_excerpt||"").slice(0,120))+'</small></button>';
+  }).join("");
+  Array.prototype.forEach.call(box.querySelectorAll(".msg"),function(b){
+    b.onclick=function(){openMsg(msgs[+b.dataset.i])};
+  });
+}
+function openMsg(m){
+  var body=m.mail_body||m.mail_excerpt||"";
+  // mail_body may contain HTML; strip tags for safety, keep text/links readable
+  var tmp=document.createElement("div");tmp.innerHTML=body;
+  var text=tmp.textContent||body;
+  $("readerBox").innerHTML='<h3>✉️ '+esc(m.mail_subject||"Mail")+'</h3><p style="color:var(--muted)">Bhejne wala: '+esc(m.mail_from)+'</p><div class="msg-body">'+esc(text.trim())+'</div>';
+  $("readerBox").scrollIntoView({behavior:"smooth"});
+}
+function check(silent){
+  if(!sid)return Promise.resolve();
+  if(!silent)$("status").textContent="Inbox check ho raha hai… ⏳";
+  return call({f:"check_email",seq:0,sid_token:sid}).then(function(d){
+    if(d.sid_token)sid=d.sid_token;
+    if(d.email)email=d.email;
+    save();showEmail();
+    msgs=(d.list||[]).slice().reverse();
+    render();
+    $("status").textContent="✅ Inbox taiyaar hai • "+msgs.length+" mail • "+new Date().toLocaleTimeString("en-IN");
+  }).catch(function(){
+    $("status").textContent="⚠️ Inbox check nahi ho paya. Internet check karke Refresh dabao.";
+  });
+}
+function newEmail(){
+  $("status").textContent="Naya email ban raha hai… ⏳";$("readerBox").innerHTML="";
+  var user="jaadugar"+Math.random().toString(36).slice(2,10);
+  var start=sid?call({f:"set_email_user",email_user:user,sid_token:sid}):call({f:"get_email_address"});
+  start.then(function(d){
+    sid=d.sid_token||sid;email=d.email_addr||email;
+    if(email.indexOf(user)!==0){
+      return call({f:"set_email_user",email_user:user,sid_token:sid}).then(function(d2){sid=d2.sid_token||sid;email=d2.email_addr||email});
+    }
+  }).then(function(){save();showEmail();msgs=[];render();return check(true)})
+  .catch(function(){$("status").textContent="⚠️ Email nahi ban paya. Thodi der baad phir try karo."});
+}
+$("copyBtn").onclick=function(){
+  if(!email)return;
+  function done(){$("copyBtn").textContent="✅ Copy Ho Gaya";setTimeout(function(){$("copyBtn").textContent="📋 Copy Karo"},2000)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(done).catch(done)}
+  else{var t=document.createElement("textarea");t.value=email;document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(e){}t.remove();done()}
+};
+$("refreshBtn").onclick=function(){check(false)};
+$("newBtn").onclick=newEmail;
+if(sid&&email){showEmail();check(false).then(function(){if(!email)newEmail()})}
+else newEmail();
+setInterval(function(){check(true)},20000);
+})();
+</script>
+</body>
+</html>

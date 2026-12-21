@@ -1,1 +1,53 @@
-{"categories":[{"description":"Comic series aur episodes — panel by panel padho.","emoji":"📚","featured":true,"name":"Comic","slug":"comic"},{"description":"Mystery, motivational aur adventure kahaniyan.","emoji":"✍️","featured":true,"name":"Kahani","slug":"kahani"},{"description":"Instagram reels aur video posts.","emoji":"🎬","featured":true,"name":"Reels & Video","slug":"reels"},{"description":"Photos aur image galleries.","emoji":"🖼️","featured":false,"name":"Gallery","slug":"gallery"},{"description":"Jaadugar ke banaye useful tools — jald aa rahe hain.","emoji":"🛠️","featured":true,"name":"Tools","slug":"tools"},{"description":"Announcements, news aur website updates.","emoji":"📢","featured":false,"name":"Updates","slug":"updates"},{"description":"Articles, tutorials, reviews aur opinions.","emoji":"📰","featured":false,"name":"Articles","slug":"articles"}]}
+{
+ "categories": [
+  {
+   "description": "Comic series aur episodes — panel by panel padho.",
+   "emoji": "📚",
+   "featured": true,
+   "name": "Comic",
+   "slug": "comic"
+  },
+  {
+   "description": "Mystery, motivational aur adventure kahaniyan.",
+   "emoji": "✍️",
+   "featured": true,
+   "name": "Kahani",
+   "slug": "kahani"
+  },
+  {
+   "description": "Instagram reels aur video posts.",
+   "emoji": "🎬",
+   "featured": true,
+   "name": "Reels & Video",
+   "slug": "reels"
+  },
+  {
+   "description": "Photos aur image galleries.",
+   "emoji": "🖼️",
+   "featured": false,
+   "name": "Gallery",
+   "slug": "gallery"
+  },
+  {
+   "description": "Jaadugar ke banaye useful free tools — Temporary Email aur aage aur bhi.",
+   "emoji": "🛠️",
+   "featured": true,
+   "name": "Tools",
+   "slug": "tools"
+  },
+  {
+   "description": "Announcements, news aur website updates.",
+   "emoji": "📢",
+   "featured": false,
+   "name": "Updates",
+   "slug": "updates"
+  },
+  {
+   "description": "Articles, tutorials, reviews aur opinions.",
+   "emoji": "📰",
+   "featured": false,
+   "name": "Articles",
+   "slug": "articles"
+  }
+ ]
+}

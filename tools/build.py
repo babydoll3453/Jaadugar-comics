@@ -88,6 +88,8 @@ def card(p, root):
 <a class="read" href="{root}{url(p)}">Padho →</a></div></article>"""
 
 for i, p in enumerate(pub):
+    if p.get("customPage"):
+        continue
     root = "../../"
     canonical = BASE + url(p)
     c = cats.get(p["category"], {})
